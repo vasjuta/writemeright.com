@@ -11,11 +11,15 @@ A static site: plain HTML, one stylesheet, one small script. There is no build s
 | `lessons.html` | 23 lessons, linked from Career |
 | `404.html` | Shown for a wrong address |
 | `style.css` | All colours are at the top, under `:root` |
-| `site.js` | Fade-in, side menu marker, 1,000 lb calculator |
+| `site.js` | Fade-in, side menu marker, 1,000 lb calculator, contact form |
 | `img/`, `video/`, `fonts/` | Media. `img/posts/` has the pictures on the Writing page, 480 by 320 |
 | `CNAME` | The domain name. Do not delete it. |
 
 The top menu is repeated in every page. To add a tab, change it in all of them.
+
+## Contact form
+
+Messages go through [FormSubmit](https://formsubmit.co), which emails them to the address in the form's `action` in `contact.html`. A new address has to be confirmed once, through a link FormSubmit sends to it.
 
 ## Making a change
 

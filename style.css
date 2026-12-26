@@ -3,9 +3,9 @@
 @font-face{font-family:Sans;src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Mono;src:url(fonts/mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
 
-/* One background, one ink, one blue. Change them here. */
-:root{color-scheme:light;--bg:#c9dff4;--ink:#0f1c2b;--soft:#3a4c60;--mute:#6f8399;--line:#a5c1dc;--card:#e6f1fb;--accent:#154f97}
-html{background:#c9dff4}
+/* One background, one ink, one green. Change them here. */
+:root{color-scheme:dark;--bg:#0f2a21;--ink:#ecf3ee;--soft:#b7cabf;--mute:#7d978a;--line:#28493d;--card:#18392e;--accent:#7bdca8}
+html{background:#0f2a21}
 
 @view-transition{navigation:auto}
 html{scroll-behavior:smooth;scroll-padding-top:40px}
@@ -52,6 +52,16 @@ main>section+section{border-top:1px solid var(--line)}
 .card.wide>div{padding:clamp(24px,3vw,40px)}
 .card.wide p{font-size:19px}
 .card.wide p:first-child{margin-top:0}
+/* Contact */
+.reach{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:48px 88px}
+.write{display:grid;gap:20px}
+.write label{font:15px/1.5 Sans,sans-serif;color:var(--soft)}
+.write input,.write textarea{display:block;width:100%;margin-top:6px;padding:13px 14px;font:18px/1.5 Sans,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--mute);border-radius:8px}
+.write textarea{min-height:180px;resize:vertical}
+.write .go{justify-self:start}
+.write .go:disabled{opacity:.6;cursor:default}
+.write [name=_honey]{display:none}
+.write p{margin:0;font:16px/1.5 Sans,sans-serif}
 address{font:600 clamp(18px,1.9vw,21px)/1.4 Sans,sans-serif;margin-top:32px;display:grid;gap:16px;justify-items:start}
 address a{text-decoration:none;overflow-wrap:anywhere;color:var(--accent)}
 address a:hover{text-decoration:underline}
@@ -97,24 +107,16 @@ section>h3{margin-top:44px}
 .lessons{counter-reset:n;margin:0;columns:2;column-gap:64px}
 .lessons li{break-inside:avoid;margin:0;padding-bottom:22px}
 
-/* 23 lessons on the Career page */
-main>.feature{background:var(--card);border:0;border-radius:18px;padding:clamp(28px,5vw,56px);margin-bottom:clamp(48px,7vw,88px)}
-.feature ol{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px 56px}
-.feature li{position:relative;padding-left:46px;font:500 20px/1.4 Sans,sans-serif;letter-spacing:-.01em;text-wrap:pretty}
-.feature li::before{content:attr(value);position:absolute;left:0;font:16px/1.75 Mono,monospace;color:var(--accent)}
-.feature p{margin-top:36px}
-.go{display:inline-block;font:600 18px/1 Sans,sans-serif;background:var(--accent);color:#fff;text-decoration:none;padding:15px 22px;border-radius:10px;transition:background-color .2s}
-.go:hover{background:var(--ink);color:#fff}
+.go{display:inline-block;font:600 18px/1 Sans,sans-serif;background:var(--accent);color:var(--bg);text-decoration:none;border:0;cursor:pointer;padding:15px 22px;border-radius:10px;transition:background-color .2s}
+.go:hover{background:var(--ink);color:var(--bg)}
 
 /* Posts with a picture */
 .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:36px}
 .posts a{text-decoration:none}
-.posts img,.posts svg{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
+.posts img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
 .posts h3{margin-top:16px;transition:color .2s}
 .posts a:hover h3{color:var(--accent)}
 .posts p{margin-top:6px;font-size:17px;line-height:1.5;color:var(--soft)}
-.posts .big{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-.posts .big h3{margin-top:4px;font-size:26px;line-height:1.2}
 main>.credit{border:0;padding-block:0}
 
 /* Distances, drawn to scale */
@@ -158,15 +160,12 @@ output{display:block;margin-top:14px;font-size:18px}
 @media(max-width:760px){
  body{font-size:18px}
  .hero p{font-size:19px}
- .card,.card.wide,.pair{grid-template-columns:minmax(0,1fr)}
+ .card,.card.wide,.pair,.reach{grid-template-columns:minmax(0,1fr)}
  .card img{aspect-ratio:1;object-position:50% 20%}
  body>header nav{gap:0 8px;justify-content:space-between;font-size:15px}
  .card.wide img{aspect-ratio:auto}
- .feature ol{grid-template-columns:1fr}
  .posts{grid-template-columns:1fr;gap:36px}
- .posts .big{grid-column:auto;display:block}
- .posts .big h3{margin-top:16px;font-size:21px;line-height:1.3}
- .play .p text{font-size:20px}
+   .play .p text{font-size:20px}
  .lessons{columns:1}
  .lifts{grid-template-columns:repeat(3,1fr)}
  .lifts fieldset{grid-column:1/-1}

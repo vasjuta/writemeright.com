@@ -19,7 +19,7 @@
 <section class="hero pair"><div><h1>I build and run production AI infrastructure.</h1>
 <p>From bare GPU clusters to agentic RL training and LLM serving, with years of data science and ML engineering behind it.</p></div><svg class="play" viewBox="0 20 640 590" role="img" aria-label="A football defence. Monitoring, capacity planning, GitOps, cost controls and evaluation stop failed nodes, idle GPUs, bad rollouts and rising cost before they reach production.">
 <path d="M0 110H640M0 210H640M0 310H640M0 410H640M0 510H640" stroke="var(--line)" stroke-width="1.5"/>
-<rect x="0" y="540" width="640" height="62" rx="6" fill="var(--accent)"/><text x="320" y="579" text-anchor="middle" fill="#fff" font-family="Mono,monospace" font-size="22" letter-spacing="5">production</text>
+<rect x="0" y="540" width="640" height="62" rx="6" fill="var(--accent)"/><text x="320" y="579" text-anchor="middle" fill="var(--bg)" font-family="Mono,monospace" font-size="22" letter-spacing="5">production</text>
 <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
 <g class="p" stroke="var(--mute)"><circle cx="80" cy="100" r="22"/><text x="80" y="62">failed nodes</text><circle cx="240" cy="100" r="22"/><text x="240" y="62">idle GPUs</text><circle cx="400" cy="100" r="22"/><text x="400" y="62">bad rollouts</text><circle cx="560" cy="100" r="22"/><text x="560" y="62">rising cost</text><path d="M80 126V214M240 126C240 160 268 170 268 214M400 126C400 160 372 170 372 214M560 126V214"/></g>
 <g class="routes" stroke="var(--accent)"><path pathLength="1" d="M80 352V228M56 228H104"/><path pathLength="1" d="M240 312C240 280 268 270 268 228M244 228H292"/><path pathLength="1" d="M400 312C400 280 372 270 372 228M348 228H396"/><path pathLength="1" d="M560 352V228M536 228H584"/><path pathLength="1" d="M320 432V330M306 346L320 330L334 346"/></g>
@@ -27,10 +27,10 @@
 <style>.p text{fill:var(--ink);stroke:none;font:17px Mono,monospace;text-anchor:middle}</style></svg></section>
 <div class="split"><nav class="toc" aria-label="On this page"><a href="#now">Now</a><a href="#build">What I build</a><a href="#ds">Data science and ML</a><a href="#before">Earlier</a><a href="#education">Education</a><a href="#ask">Where I can help</a></nav><div>
 <section id="now"><h2>Now</h2>
-<p>Senior ML platform engineer at Dream since 2025. I own the architecture of the company's AI infrastructure, across AWS and on-premises.</p>
+<p>Senior ML platform engineer at <a href="https://dreamgroup.com">Dream</a>, an AI cybersecurity start-up. I own the architecture of the company's AI infrastructure, in the cloud and on-premises.</p>
 <p>The platform covers the full life of a model: training, evaluation and serving in production.</p></section>
 <section id="build"><h2>What I build</h2><div class="list">
-<div><h3>GPU clusters</h3><p>Multi-node GPU clusters, built from scratch and defined as code, on AWS and on-premises. Networking, multi-account access, storage and cost controls included.</p><p class="tools">Terraform, Kubernetes, EKS, RKE2</p></div>
+<div><h3>GPU clusters</h3><p>Multi-node GPU clusters, built from scratch and defined as code, in the cloud and on-premises. Networking, multi-account access, storage and cost controls included.</p><p class="tools">Terraform, Kubernetes, EKS, RKE2</p></div>
 <div><h3>Training platform</h3><p>Singlehandedly built a platform for agentic RL workflows, twice. Multi-node RL with tool-calling agents, LLM-as-judge rewards and trace-level evaluation, along with SFT and DPO. Researchers submit and manage jobs on any cluster through a single CLI.</p><p class="tools">NeMo-RL, Ray, KubeRay</p></div>
 <div><h3>GPU capacity</h3><p>Leading the design and build of a GPU reservation and capacity engine. It's a declarative, GitOps-driven pool across cloud and on-premises clusters, with automated onboarding, schema validation and policy guardrails.</p><p class="tools">GitOps, Volcano, HAMi</p></div>
 <div><h3>Production inference</h3><p>We serve LLMs in production across several clusters, deployed through GitOps. The work runs from model rollout to troubleshooting GPU nodes: NVLink fabric, NCCL and drivers.</p><p class="tools">vLLM, ArgoCD, Helm</p></div>

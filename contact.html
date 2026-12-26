@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Contact</title>
-<meta name="description" content="Email, LinkedIn and Medium.">
+<meta name="description" content="Email, LinkedIn, Medium and a contact form.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Contact">
-<meta property="og:description" content="Email, LinkedIn and Medium.">
+<meta property="og:description" content="Email, LinkedIn, Medium and a contact form.">
 <meta property="og:image" content="https://writemeright.com/img/portrait.jpg">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -16,13 +16,19 @@
 <body>
 <header><nav aria-label="Main"><a href="index.html">Home</a><a href="work.html">Work</a><a href="career.html">Career</a><a href="sports.html">Sports</a><a href="writing.html">Writing</a><a href="contact.html" aria-current=page>Contact</a></nav></header>
 <main>
-<section class="card contact"><figure><img src="img/heart.jpg" alt="Me outdoors in a blue running shirt with a race medal, one hand on my heart" style=""></figure><div>
-<h1>Contact</h1>
-<p>Questions about AI infrastructure, careers or sport are always welcome.</p>
+<section class="hero reach"><div><h1>Contact</h1>
 <address><a href="mailto:writeme33right@gmail.com">writeme33right@gmail.com</a>
 <a href="https://www.linkedin.com/in/vassily-nezhid-996a423">linkedin.com/in/<wbr>vassily-nezhid-996a423</a>
-<a href="https://medium.com/@vassily_">medium.com/@vassily_</a></address>
-</div></section>
+<a href="https://medium.com/@vassily_">medium.com/@vassily_</a></address></div>
+<form class="write" action="https://formsubmit.co/writeme33right@gmail.com" method="post">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Message<textarea name="message" required></textarea></label>
+<input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="_subject" value="New message from writemeright.com">
+<button class="go">Send</button>
+<p role="status"></p>
+</form></section>
 </main>
 </body>
 </html>
