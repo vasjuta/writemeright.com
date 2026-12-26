@@ -8,11 +8,11 @@ A static site: plain HTML, one stylesheet, one small script. There is no build s
 | --- | --- |
 | `index.html` | Front page |
 | `work.html`, `career.html`, `sports.html`, `writing.html`, `contact.html` | One file per tab |
-| `lessons.html` | 23 lessons, linked from Writing and Career |
+| `lessons.html` | 23 lessons, linked from Career |
 | `404.html` | Shown for a wrong address |
 | `style.css` | All colours are at the top, under `:root` |
 | `site.js` | Fade-in, side menu marker, 1,000 lb calculator |
-| `img/`, `video/`, `fonts/` | Media |
+| `img/`, `video/`, `fonts/` | Media. `img/posts/` has the pictures on the Writing page, 480 by 320 |
 | `CNAME` | The domain name. Do not delete it. |
 
 The top menu is repeated in every page. To add a tab, change it in all of them.
