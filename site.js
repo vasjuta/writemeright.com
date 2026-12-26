@@ -1,4 +1,4 @@
-// The page is complete without this file. It adds motion, the section marker, the calculator and sending the contact form without leaving the page.
+// The page is complete without this file. It adds motion, the section marker, the calculator and the contact form.
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -46,21 +46,12 @@ if (calc) {
   show();
 }
 
-// Contact form: FormSubmit passes the message on by email. Without this script the form still works, through their page.
+// Contact form: puts the message into an email in the visitor's own mail app
 const form = document.querySelector('.write');
-if (form) form.addEventListener('submit', async e => {
+if (form) form.addEventListener('submit', e => {
   e.preventDefault();
-  const button = form.querySelector('button'), status = form.querySelector('[role=status]');
-  button.disabled = true;
-  status.textContent = 'Sending...';
-  try {
-    const r = await fetch(form.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-    const answer = await r.json();
-    if (!r.ok || String(answer.success) !== 'true') throw new Error(answer.message);
-    form.reset();
-    status.textContent = 'Thank you. Your message is on its way.';
-  } catch {
-    status.textContent = "That didn't go through. Please write to writeme33right@gmail.com instead.";
-  }
-  button.disabled = false;
+  const { name, message } = Object.fromEntries(new FormData(form));
+  const q = encodeURIComponent;
+  location.href = `${form.action}?subject=${q('writemeright.com: message from ' + name)}&body=${q(message.replace(/\r?\n/g, '\r\n'))}`;
+  form.querySelector('[role=status]').textContent = 'Your email app should open with the message, ready to send.';
 });

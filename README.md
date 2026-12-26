@@ -19,7 +19,7 @@ The top menu is repeated in every page. To add a tab, change it in all of them.
 
 ## Contact form
 
-Messages go through [FormSubmit](https://formsubmit.co), which emails them to the address in the form's `action` in `contact.html`. A new address has to be confirmed once, through a link FormSubmit sends to it.
+The form opens the visitor's email app with the message filled in. The address is in the form's `action` in `contact.html`.
 
 ## Making a change
 
