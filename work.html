@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Work</title>
+<meta name="description" content="The work of an ML platform engineer: GPU clusters, training and inference today, the three professions before it, and the questions I work on.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Work">
+<meta property="og:description" content="The work of an ML platform engineer: GPU clusters, training and inference today, the three professions before it, and the questions I work on.">
+<meta property="og:image" content="https://writemeright.com/img/portrait.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header><nav aria-label="Main"><a href="index.html">Home</a><a href="work.html" aria-current=page>Work</a><a href="career.html">Career</a><a href="sports.html">Sports</a><a href="writing.html">Writing</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<section class="hero pair"><div><h1>I build the ground AI models stand on.</h1>
+<p>GPU clusters, and the training and inference platforms that run on them.</p></div><svg class="play" viewBox="0 30 640 565" role="img" aria-label="A football play. The players are data, GPUs, training, evaluation and serving, and the route ends at people.">
+<path d="M0 110H640M0 210H640M0 310H640M0 410H640M0 510H640" stroke="var(--line)" stroke-width="1.5"/>
+<g fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<g class="p"><circle cx="320" cy="520" r="24"/><text x="320" y="576">data</text><circle cx="170" cy="440" r="24"/><text x="170" y="496">GPUs</text><circle cx="320" cy="400" r="24"/><text x="238" y="406">training</text><circle cx="470" cy="440" r="24"/><text x="470" y="496">evaluation</text><circle cx="590" cy="400" r="24"/><text x="590" y="456">serving</text></g><g stroke="var(--mute)"><path d="M187 249l26 26m0-26l-26 26"/><path d="M307 237l26 26m0-26l-26 26"/><path d="M427 249l26 26m0-26l-26 26"/><path d="M97 157l26 26m0-26l-26 26"/><path d="M387 127l26 26m0-26l-26 26"/></g>
+<g class="routes" stroke="var(--accent)"><path pathLength="1" d="M320 494V428"/><path pathLength="1" d="M146 430C70 400 50 330 58 250m-14 20l14-20 18 17"/><path pathLength="1" d="M346 392C400 350 420 350 458 412m-6-24l6 24-23-9"/><path pathLength="1" d="M496 440C530 440 540 425 562 412"/><path pathLength="1" d="M590 374V200C590 120 560 70 470 66m23-14l-23 14 21 17"/></g>
+</g><text x="452" y="73" text-anchor="end" fill="var(--accent)" font-family="Mono,monospace" font-size="20">people</text>
+<style>.p text{fill:var(--ink);stroke:none;font:17px Mono,monospace;text-anchor:middle}</style></svg></section>
+<div class="split"><nav class="toc" aria-label="On this page"><a href="#now">Now</a><a href="#build">What I build</a><a href="#before">Before</a><a href="#education">Education</a><a href="#ask">Questions I work on</a></nav><div>
+<section id="now"><h2>Now</h2>
+<p>I'm a senior ML platform engineer at Dream, where I've been since 2025. I own the architecture of our AI infrastructure, in the cloud and on our own hardware.</p>
+<p>My users are researchers. They should be able to train a model, find out whether it got better and put it to work, without having to think about the machines underneath.</p></section>
+<section id="build"><h2>What I build</h2><div class="list">
+<div><h3>GPU clusters</h3><p>I build multi-node GPU clusters from scratch, on AWS and on-premises. That covers the machines and everything around them: networking, access across several cloud accounts, storage, and keeping the cost under control. All of it is defined as code, so a cluster can be reviewed, repeated and repaired.</p><p class="tools">Terraform, Kubernetes, EKS, RKE2</p></div>
+<div><h3>Training platform</h3><p>I built, on my own, the platform our researchers use to train AI agents with reinforcement learning across many nodes. The agents learn to use tools, a second model judges their answers, and every step they take can be traced and evaluated. Researchers submit and follow their jobs on any cluster with a single command line tool.</p><p class="tools">NeMo-RL, Ray, KubeRay</p></div>
+<div><h3>GPU capacity</h3><p>GPUs are expensive, and everyone needs them at the same time. I lead the design and build of a reservation system that shares them between teams, across cloud and on-premises clusters. Each reservation is a reviewed change in Git, checked against a schema and a set of policies before it takes effect.</p><p class="tools">GitOps, Volcano, HAMi</p></div>
+<div><h3>Inference</h3><p>I run large language models in production on our own infrastructure: rolling out new models, serving several clients from the same hardware, and finding out why one GPU node behaves differently from its neighbours. The cause may be a driver, a link between cards or a line of configuration.</p><p class="tools">vLLM, ArgoCD, Helm, NVLink, NCCL</p></div>
+<div><h3>Observability</h3><p>I set up the monitoring for training and inference, so that problems are found and fixed early. It covers everything from the temperature of a single GPU to the full trace of a model's answer.</p><p class="tools">Grafana, Prometheus, Loki, DCGM, Langfuse</p></div>
+</div></section>
+<section id="before"><h2>Before</h2><div class="list">
+<div><small>2021 to 2024</small><h3>Data scientist</h3><p>At HiredScore I worked on matching people to jobs for Fortune 500 companies. I explored the data, designed the models and took them all the way to production. Workday later bought the company.</p></div>
+<div><small>2015 to 2020</small><h3>NLP engineer</h3><p>Five years of teaching computers to work with language, before large language models: a multilingual grammar and style checker, a predictive keyboard, chatbots, and models that classify large collections of text.</p></div>
+<div><small>2014 to 2015</small><h3>Co-founder</h3><p>A start-up that analysed sports injury data, with a focus on language processing.</p></div>
+<div><small>2002 to 2013</small><h3>Software developer</h3><p>Programming and system administration in the army, then web development, enterprise feedback systems, and software for embedded devices, from the bootloader to the interface.</p></div>
+</div></section>
+<section id="education"><h2>Education</h2><p>B.Sc. in Computer Sciences, Technion, 2002.</p><p>M.Sc. in Financial Engineering, WorldQuant University, expected in 2027.</p></section>
+<section id="ask"><h2>Questions I work on</h2>
+<ul class="qs">
+<li>What new GPU servers need before researchers can use them</li>
+<li>Training in the cloud, on-premises, or both</li>
+<li>Sharing GPUs between teams fairly, without a spreadsheet</li>
+<li>Running several models or clients on one card</li>
+<li>Going from one training node to many</li>
+<li>Taking a trained checkpoint to a model that serves real traffic</li>
+<li>Knowing what each client's GPU usage costs</li>
+</ul><p>I'm happy to talk about any of these. My <a href="contact.html">contact details</a> are one page away.</p></section>
+</div></div>
+</main>
+</body>
+</html>
