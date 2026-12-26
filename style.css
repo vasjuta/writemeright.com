@@ -3,9 +3,9 @@
 @font-face{font-family:Sans;src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Mono;src:url(fonts/mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
 
-/* One background, one ink, one purple. Change them here. */
-:root{color-scheme:dark;--bg:#0e0a1a;--ink:#f1eff8;--soft:#c0b9d6;--mute:#8b83a8;--line:#2f2652;--card:#1d1539;--accent:#ab9dff;--fill:#4d3ac4;--on:#ffffff}
-html{background:#0e0a1a}
+/* One background, one ink, one light blue. Change them here. */
+:root{color-scheme:dark;--bg:#111315;--ink:#eef0f2;--soft:#b6bcc3;--mute:#808890;--line:#2b3035;--card:#1c2024;--accent:#8fc7ff;--fill:#8fc7ff;--on:#111315}
+html{background:#111315}
 
 @view-transition{navigation:auto}
 html{scroll-behavior:smooth;scroll-padding-top:40px}
