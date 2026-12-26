@@ -3,9 +3,9 @@
 @font-face{font-family:Sans;src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Mono;src:url(fonts/mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
 
-/* One background, one ink, one green. Change them here. */
-:root{color-scheme:dark;--bg:#0f2a21;--ink:#ecf3ee;--soft:#b7cabf;--mute:#7d978a;--line:#28493d;--card:#18392e;--accent:#7bdca8}
-html{background:#0f2a21}
+/* One background, one ink, one purple. Change them here. */
+:root{color-scheme:dark;--bg:#0e0a1a;--ink:#f1eff8;--soft:#c0b9d6;--mute:#8b83a8;--line:#2f2652;--card:#1d1539;--accent:#ab9dff;--fill:#4d3ac4;--on:#ffffff}
+html{background:#0e0a1a}
 
 @view-transition{navigation:auto}
 html{scroll-behavior:smooth;scroll-padding-top:40px}
@@ -105,7 +105,7 @@ section>h3{margin-top:44px}
 .lessons{counter-reset:n;margin:0;columns:2;column-gap:64px}
 .lessons li{break-inside:avoid;margin:0;padding-bottom:22px}
 
-.go{display:inline-block;font:600 18px/1 Sans,sans-serif;background:var(--accent);color:var(--bg);text-decoration:none;border:0;cursor:pointer;padding:15px 22px;border-radius:10px;transition:background-color .2s}
+.go{display:inline-block;font:600 18px/1 Sans,sans-serif;background:var(--fill);color:var(--on);text-decoration:none;border:0;cursor:pointer;padding:15px 22px;border-radius:10px;transition:background-color .2s}
 .go:hover{background:var(--ink);color:var(--bg)}
 
 /* Posts with a picture */
