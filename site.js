@@ -7,8 +7,8 @@ if (!calm) {
   const seen = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
   }), { rootMargin: '0px 0px -8% 0px' });
-  $$('section > *, .split section .list > *, .qs > *, .steps > *, .list > *, ol.lessons > *')
-    .filter(el => !el.matches('.list, .qs, .steps, ol.lessons'))
+  $$('section > *, .split section .list > *, .qs > *, .list > *, ol.lessons > *')
+    .filter(el => !el.matches('.list, .qs, ol.lessons'))
     .forEach(el => { el.classList.add('reveal'); seen.observe(el); });
 }
 
