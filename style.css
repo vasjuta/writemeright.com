@@ -111,6 +111,9 @@ section>h3{margin-top:44px}
 .posts h3{margin-top:16px;transition:color .2s}
 .posts a:hover h3{color:var(--accent)}
 .posts p{margin-top:6px;font-size:17px;line-height:1.5;color:var(--soft)}
+.posts .top{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:28px 44px;align-items:center}
+.posts .top h3{margin-top:0;font-size:clamp(24px,2.8vw,34px);line-height:1.15}
+.posts .top p{margin-top:14px;font-size:19px}
 main>.credit{border:0;padding-block:0}
 
 /* Distances, drawn to scale */
@@ -160,6 +163,7 @@ output{display:block;margin-top:14px;font-size:18px}
  body>header nav{gap:0 8px;justify-content:space-between;font-size:15px}
  .card.wide img{aspect-ratio:auto}
  .posts{grid-template-columns:1fr;gap:36px}
+ .posts .top{grid-template-columns:1fr;gap:16px}
    .play .p text{font-size:20px}
  .lessons{columns:1}
  .lifts{grid-template-columns:repeat(3,1fr)}
