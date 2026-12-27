@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Work</title>
-<meta name="description" content="Senior ML platform engineer with a data science background: production AI infrastructure, GPU clusters, agentic RL training and LLM inference.">
+<meta name="description" content="Senior ML platform engineer with a data science background: production AI infrastructure on Kubernetes, GPU clusters, agentic RL training and LLM inference.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Work">
-<meta property="og:description" content="Senior ML platform engineer with a data science background: production AI infrastructure, GPU clusters, agentic RL training and LLM inference.">
+<meta property="og:description" content="Senior ML platform engineer with a data science background: production AI infrastructure on Kubernetes, GPU clusters, agentic RL training and LLM inference.">
 <meta property="og:image" content="https://writemeright.com/img/portrait.jpg">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -17,7 +17,7 @@
 <header><nav aria-label="Main"><a href="index.html">Home</a><a href="work.html" aria-current=page>Work</a><a href="career.html">Career</a><a href="sports.html">Sports</a><a href="writing.html">Writing</a><a href="contact.html">Contact</a></nav></header>
 <main>
 <section class="hero pair"><div><h1>I build and run production AI infrastructure.</h1>
-<p>From bare GPU clusters to agentic RL training and LLM serving, with years of data science and ML engineering behind it.</p></div><svg class="play" viewBox="0 20 640 590" role="img" aria-label="A football defence. Monitoring, capacity planning, GitOps, cost controls and evaluation stop failed nodes, idle GPUs, bad rollouts and rising cost before they reach production.">
+<p>Kubernetes GPU clusters in the cloud and on-premises, agentic RL training and LLM serving, designed, built and run end to end, with years of data science and ML engineering behind it.</p></div><svg class="play" viewBox="0 20 640 590" role="img" aria-label="A football defence. Monitoring, capacity planning, GitOps, cost controls and evaluation stop failed nodes, idle GPUs, bad rollouts and rising cost before they reach production.">
 <path d="M0 110H640M0 210H640M0 310H640M0 410H640M0 510H640" stroke="var(--line)" stroke-width="1.5"/>
 <rect x="0" y="540" width="640" height="62" rx="6" fill="var(--fill)"/><text x="320" y="579" text-anchor="middle" fill="var(--on)" font-family="Mono,monospace" font-size="22" letter-spacing="5">production</text>
 <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
@@ -28,13 +28,13 @@
 <div class="split"><nav class="toc" aria-label="On this page"><a href="#now">Now</a><a href="#build">What I build</a><a href="#ds">Data science and ML</a><a href="#before">Earlier</a><a href="#education">Education</a><a href="#ask">Where I can help</a></nav><div>
 <section id="now"><h2>Now</h2>
 <p>Senior ML platform engineer at <a href="https://dreamgroup.com">Dream</a>, an AI cybersecurity start-up. I own the architecture of the company's AI infrastructure, in the cloud and on-premises.</p>
-<p>The platform covers the full life of a model: training, evaluation and serving in production.</p></section>
+<p>The platform runs on Kubernetes and covers the full life of a model: training, evaluation and serving in production. Researchers get GPUs, data and tools without having to think about where any of it runs.</p></section>
 <section id="build"><h2>What I build</h2><div class="list">
-<div><h3>GPU clusters</h3><p>Multi-node GPU clusters, built from scratch and defined as code, in the cloud and on-premises. Networking, multi-account access, storage and cost controls included.</p><p class="tools">Terraform, Kubernetes, EKS, RKE2</p></div>
-<div><h3>Training platform</h3><p>Singlehandedly built a platform for agentic RL workflows, twice. Multi-node RL with tool-calling agents, LLM-as-judge rewards and trace-level evaluation, along with SFT and DPO. Researchers submit and manage jobs on any cluster through a single CLI.</p><p class="tools">NeMo-RL, Ray, KubeRay</p></div>
-<div><h3>GPU capacity</h3><p>Leading the design and build of a GPU reservation and capacity engine. It's a declarative, GitOps-driven pool across cloud and on-premises clusters, with automated onboarding, schema validation and policy guardrails.</p><p class="tools">GitOps, Volcano, HAMi</p></div>
-<div><h3>Production inference</h3><p>We serve LLMs in production across several clusters, deployed through GitOps. The work runs from model rollout to troubleshooting GPU nodes: NVLink fabric, NCCL and drivers.</p><p class="tools">vLLM, ArgoCD, Helm</p></div>
-<div><h3>Observability</h3><p>We built the monitoring for training and inference workloads, from GPU health metrics to full traces of model answers.</p><p class="tools">Grafana, Prometheus, Loki, DCGM, Langfuse</p></div>
+<div><h3>GPU clusters</h3><p>Multi-node GPU clusters on Kubernetes, built from scratch and defined as code: EKS on reserved cloud capacity, RKE2 on our own servers. Networking, multi-account access, shared storage and cost controls are part of the build, so a new cluster can live in its own account, right next to the data it trains on.</p><p class="tools">Kubernetes, EKS, RKE2, Terraform, AWS</p></div>
+<div><h3>Training platform</h3><p>Designed and built, twice, the platform our researchers use for agentic RL: multi-node RL with tool-calling agents, LLM-as-judge rewards and trace-level evaluation, along with SFT and DPO. Researchers submit, follow and stop jobs on any cluster through a single CLI, without writing a line of Kubernetes.</p><p class="tools">NeMo-RL, Ray, KubeRay</p></div>
+<div><h3>GPU capacity</h3><p>Leading the design and build of a GPU reservation and capacity engine: one declarative pool across cloud and on-premises clusters, kept in Git. Every reservation, cluster and end date is a reviewed pull request, validated against a schema and onboarded through the same Terraform and Helm path.</p><p class="tools">GitOps, Terraform, Helm, GitHub Actions</p></div>
+<div><h3>Production inference</h3><p>We serve LLMs in production across several clusters, deployed through GitOps with Argo CD. The work runs from model rollout down to the bottom of the stack when a GPU node misbehaves: NVLink fabric, NCCL and drivers.</p><p class="tools">vLLM, Argo CD, Helm</p></div>
+<div><h3>Observability</h3><p>Monitoring for training and inference in one Grafana stack, from GPU health and utilization to full traces of model answers. Idle GPUs and failing nodes show up before anyone has to ask.</p><p class="tools">Grafana, Alloy, Prometheus, Loki, DCGM, Langfuse</p></div>
 </div></section>
 <section id="ds"><h2>Data science and ML engineering</h2>
 <p>Before running the platforms, I was the one who needed them. I've taken models from research to production myself, so I know both sides.</p><div class="list">
@@ -49,10 +49,12 @@
 <section id="ask"><h2>Where I can help</h2>
 <ul class="qs">
 <li>Preparing new GPU servers for researchers</li>
-<li>Choosing between cloud, on-premises and both</li>
+<li>Running GPU workloads on Kubernetes: drivers, device plugins, scheduling and multi-node networking</li>
+<li>Choosing between cloud, on-premises and both, and how to buy the GPUs</li>
 <li>Sharing GPUs between teams and tracking what they cost</li>
 <li>Growing from one training node to many</li>
 <li>Setting up RL, SFT and DPO training</li>
+<li>Training on sensitive data without moving it</li>
 <li>Taking a trained model to production inference</li>
 </ul><p>If one of these is on your list, <a href="contact.html">write to me</a>.</p></section>
 </div></div>
