@@ -65,7 +65,7 @@ address a{text-decoration:none;overflow-wrap:anywhere;color:var(--accent)}
 address a:hover{text-decoration:underline}
 .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:center}
 figure{margin:0}
-figure img{width:100%;border-radius:10px;object-fit:cover}
+figure img{width:100%;height:auto;border-radius:10px;object-fit:cover}
 video{display:block;width:100%;height:auto;border-radius:10px;background:var(--ink)}
 figcaption{font:15px/1.5 Sans,sans-serif;color:var(--soft);margin-top:10px}
 section>figure,section>.duo{margin-top:36px}
