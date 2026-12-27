@@ -42,7 +42,7 @@ ffmpeg -ss 2 -i input.mp4 -frames:v 1 -vf "scale=480:-2" video/name.jpg
 ```
 
 ```html
-<figure><video controls muted playsinline preload="none" poster="video/name.jpg" src="video/name.mp4"></video><figcaption>Caption</figcaption></figure>
+<figure><video controls muted playsinline preload="none" poster="video/name.jpg" src="video/name.mp4"></video></figure>
 ```
 
 Keep videos to a few megabytes. GitHub refuses files over 100 MB, and a published site may be up to 1 GB. Longer videos belong on YouTube, with a link from here.
