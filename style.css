@@ -70,6 +70,7 @@ figure img{width:100%;height:auto;border-radius:10px;object-fit:cover}
 video{display:block;width:100%;height:auto;border-radius:10px;background:var(--ink)}
 .tall{max-width:360px}
 section>figure,section>.duo{margin-top:36px}
+.pair>figure{margin:0}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 
 /* Side menu that follows the text */
