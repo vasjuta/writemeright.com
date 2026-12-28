@@ -55,7 +55,7 @@ main>section+section{border-top:1px solid var(--line)}
 .card.wide p:first-child{margin-top:0}
 /* Contact */
 .reach{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:48px 88px}
-.write{display:grid;gap:20px;align-content:start}
+.write{display:grid;gap:20px;align-content:start;padding-top:5px}
 .write label{font:15px/1.5 Sans,sans-serif;color:var(--soft)}
 .write input,.write textarea{display:block;width:100%;margin-top:6px;padding:13px 14px;font:18px/1.5 Sans,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--mute);border-radius:8px}
 .write textarea{min-height:180px;resize:vertical}
@@ -64,6 +64,8 @@ main>section+section{border-top:1px solid var(--line)}
 .write small{display:block;font-size:15px;color:var(--mute)}
 .write .follow{font-size:16px;color:var(--soft)}
 .reach>div>p{font-size:19px}
+.reach>h1{grid-column:1/-1;margin-bottom:-16px}
+.reach>div>p:first-child{margin-top:0}
 address{font:600 clamp(18px,1.9vw,21px)/1.4 Sans,sans-serif;margin-top:32px;display:grid;gap:16px;justify-items:start}
 address a{text-decoration:none;overflow-wrap:anywhere;color:var(--accent)}
 address a:hover{text-decoration:underline}
