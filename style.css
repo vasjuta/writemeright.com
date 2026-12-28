@@ -46,6 +46,7 @@ main>section+section{border-top:1px solid var(--line)}
 /* Front page: the whole photo, uncropped */
 .long{font-size:clamp(30px,3.9vw,46px);line-height:1.14;max-width:23em}
 .long span{color:var(--accent)}
+.hero .long+p{max-width:calc(clamp(30px,3.9vw,46px)*21.2)} /* as wide as the headline above it */
 .hello{padding-block:clamp(28px,4vw,48px)}
 .card.wide{grid-template-columns:minmax(0,13fr) minmax(0,8fr);margin-top:clamp(28px,3.4vw,44px)}
 .card.wide img{height:auto;aspect-ratio:auto}
