@@ -5,6 +5,6 @@ cd "$(dirname "$0")" || exit 1
 for f in style.css site.js; do
   v=$(git hash-object "$f" | cut -c1-8)
   for p in *.html; do
-    sed "s/\"$f[^\"]*\"/\"$f?v=$v\"/" "$p" >"$p.tmp" && cat "$p.tmp" >"$p" && rm "$p.tmp"
+    sed "s#\"\(/\{0,1\}\)$f[^\"]*\"#\"\1$f?v=$v\"#" "$p" >"$p.tmp" && cat "$p.tmp" >"$p" && rm "$p.tmp"
   done
 done
