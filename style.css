@@ -60,7 +60,6 @@ main>.find{border:0;padding-block:0 clamp(40px,5vw,64px)}
 .four h3{color:var(--accent)}
 .four p{font-size:18px;line-height:1.5}
 .find>p{margin-top:32px;max-width:none}
-.find>p:first-child{margin-top:16px}
 /* Contact */
 .reach{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:48px 88px}
 .write{display:grid;gap:20px;align-content:start;padding-top:5px}
