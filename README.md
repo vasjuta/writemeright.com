@@ -14,6 +14,8 @@ A static site: plain HTML, one stylesheet, one small script. There is no build s
 | `site.js` | Fade-in, side menu marker, 1,000 lb calculator, contact form |
 | `stamp.sh` | Run after changing `style.css` or `site.js`, see below |
 | `img/`, `video/`, `fonts/` | Media. `img/posts/` has the pictures on the Writing page, 480 by 320 |
+| `sitemap.xml`, `robots.txt` | The page list for search engines. Add new pages to the sitemap. |
+| `google4d8f426a435bd977.html` | Proves to Google Search Console that the site is yours. Do not delete it. |
 | `CNAME` | The domain name. Do not delete it. |
 
 The top menu is repeated in every page. To add a tab, change it in all of them.
@@ -49,6 +51,10 @@ ffmpeg -ss 2 -i input.mp4 -frames:v 1 -vf "scale=480:-2" video/name.jpg
 ```
 
 Keep videos to a few megabytes. GitHub refuses files over 100 MB, and a published site may be up to 1 GB. Longer videos belong on YouTube, with a link from here.
+
+## Visitor count
+
+Visits are counted by GoatCounter, without cookies, and shown at https://vasjuta.goatcounter.com. The script is the last line of `<head>` on every page except `404.html`; a new page needs it too, and its own `canonical` link.
 
 ## This repository is public
 
