@@ -12,6 +12,7 @@ A static site: plain HTML, one stylesheet, one small script. There is no build s
 | `404.html` | Shown for a wrong address |
 | `style.css` | All colours are at the top, under `:root` |
 | `site.js` | Fade-in, side menu marker, 1,000 lb calculator, contact form |
+| `stamp.sh` | Run after changing `style.css` or `site.js`, see below |
 | `img/`, `video/`, `fonts/` | Media. `img/posts/` has the pictures on the Writing page, 480 by 320 |
 | `CNAME` | The domain name. Do not delete it. |
 
@@ -29,6 +30,8 @@ python3 -m http.server      # preview on http://localhost:8000
 git commit -am "New photo on the front page"
 git push -u origin new-photo
 ```
+
+If you changed `style.css` or `site.js`, run `./stamp.sh` before the commit. It updates the version in their links on every page, so visitors who have been here before get the new file.
 
 Open a pull request and merge it. GitHub Pages puts `main` online by itself, usually within a couple of minutes. To undo a change, revert its pull request.
 
