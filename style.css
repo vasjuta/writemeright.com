@@ -107,8 +107,7 @@ section>figure,section>.duo{margin-top:36px}
  .list>:hover{opacity:1;background:var(--card)}
 }
 
-.qs,.lessons{list-style:none;margin:28px 0 0;padding:0}
-.qs li{font:500 20px/1.4 Sans,sans-serif;letter-spacing:-.01em;margin-top:16px;text-wrap:pretty}
+.lessons{list-style:none;margin:28px 0 0;padding:0}
 .lessons li{counter-increment:n;position:relative;padding-left:46px;margin-top:18px;max-width:62ch}
 .lessons li::before{content:counter(n);position:absolute;left:0;top:4px;font:16px/1.6 Mono,monospace;color:var(--accent)}
 section>h3{margin-top:44px}
