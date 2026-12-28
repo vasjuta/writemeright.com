@@ -53,6 +53,8 @@ main>section+section{border-top:1px solid var(--line)}
 .card.wide>div{padding:20px clamp(24px,2.6vw,36px)}
 .card.wide p{font-size:18px}
 .card.wide p:first-child{margin-top:0}
+s{position:relative;display:inline-block;text-decoration:none;color:var(--soft)}
+s::after{content:"";position:absolute;left:-2px;right:-2px;top:56%;height:2px;border-radius:1px;background:var(--accent);rotate:-7deg}
 main>.find{border:0;padding-block:0 clamp(40px,5vw,64px)}
 .four{display:grid;grid-template-columns:repeat(4,1fr);margin-top:0}
 .four h3{color:var(--accent)}
