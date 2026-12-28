@@ -15,6 +15,7 @@ A static site: plain HTML, one stylesheet, one small script. There is no build s
 | `stamp.sh` | Run after changing `style.css` or `site.js`, see below |
 | `img/`, `video/`, `fonts/` | Media. `img/posts/` has the pictures on the Writing page, 480 by 320 |
 | `sitemap.xml`, `robots.txt` | The page list for search engines. Add new pages to the sitemap. |
+| `google4d8f426a435bd977.html` | Proves to Google Search Console that the site is yours. Do not delete it. |
 | `CNAME` | The domain name. Do not delete it. |
 
 The top menu is repeated in every page. To add a tab, change it in all of them.
